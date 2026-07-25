@@ -33,6 +33,11 @@ import bannerImg from "@/assets/banner.jpeg"; // .jpeg hai
 import photoEditingServiceImg from "@/assets/photo-editing.png"; 
 import aiAssistedImg from "@/assets/AI-Assisted Design.jpeg";
 
+
+// review section
+import { ReviewsSection } from "@/components/ReviewsSection";
+
+
 export const Route = createFileRoute("/")({
   component: Index,
 });
@@ -149,6 +154,7 @@ function Index() {
       <Stats />
       <Testimonials />
       <Contact />
+      <ReviewsSection />
       <Footer />
       <AnimatePresence>
         {showTop && (
@@ -944,6 +950,9 @@ function ContactRow({ icon: Icon, label, value }: { icon: any; label: string; va
     </div>
   );
 }
+
+
+
 
 /* ---------------------------------- FOOTER --------------------------------- */
 /* ---------------------------------- FOOTER --------------------------------- */
